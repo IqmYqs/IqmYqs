@@ -29,25 +29,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a Full Stack Developer with approximately 5 years of experience
-in designing, developing, and maintaining web applications.
-
-I enjoy solving business problems through technology and building
-reliable, maintainable, and scalable software solutions.
-
-- 💻 Experienced in C#/.NET, React, Vue.js, and PHP/Laravel.
-- 🏗️ Interested in System Design and Software Architecture.
-- 🔌 Experienced in RESTful API Development and System Integration.
-- 🗄️ Experienced in Relational Database Design and SQL.
-- 🚀 Experienced in Application Deployment, Docker, and Azure.
-- 🤖 Interested in AI-Assisted Development and Workflow Automation.
-- 🌱 Continuously learning new technologies and improving my skills.
-- 🎯 Focused on Clean Code, Maintainability, and Business Value.
-
----
-
 ## 🛠️ Tech Stack
 
 <img
