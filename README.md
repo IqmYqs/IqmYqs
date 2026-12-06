@@ -50,29 +50,10 @@ reliable, maintainable, and scalable software solutions.
 
 ## 🛠️ Tech Stack
 
-<h3>Programming Languages</h3>
-<img src="https://skillicons.dev/icons?i=cs,js,ts,php,py" />
-
-<h3>Frontend Development</h3>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,jquery,tailwind,bootstrap" />
-
-<h3>Backend Development</h3>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,laravel,django" />
-
-<h3>Database & Cache</h3>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis" />
-
-<h3>Cloud & DevOps</h3>
-<img src="https://skillicons.dev/icons?i=azure,firebase,cloudflare,docker,kubernetes,bash" />
-
-<h3>Development Tools</h3>
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman" />
-
-<h3>Design Tools</h3>
-<img src="https://skillicons.dev/icons?i=figma,ps,ai" />
-
-<h3>Other Technologies</h3>
-<img src="https://skillicons.dev/icons?i=wordpress,arduino" />
+<img
+  src="https://skillicons.dev/icons?i=cs,js,ts,php,py,html,css,react,nextjs,vue,jquery,tailwind,bootstrap,dotnet,nodejs,express,laravel,django,mysql,postgres,redis,azure,firebase,cloudflare,docker,kubernetes,bash,git,github,gitlab,postman,figma,ps,ai,wordpress,arduino&perline=9"
+  alt="Technology Stack"
+/>
 
 ---
 
