@@ -32,7 +32,7 @@
 ## 🛠️ Tech Stack
 
 <img
-  src="https://skillicons.dev/icons?i=cs,js,ts,php,py,html,css,react,nextjs,vue,jquery,tailwind,bootstrap,dotnet,nodejs,express,laravel,django,mysql,postgres,redis,azure,firebase,cloudflare,docker,kubernetes,bash,git,github,gitlab,postman,figma,ps,ai,wordpress,arduino&perline=9"
+  src="https://skillicons.dev/icons?i=cs,js,ts,php,py,html,css,react,nextjs,vue,jquery,tailwind,bootstrap,dotnet,nodejs,express,laravel,django,mysql,postgres,redis,azure,firebase,cloudflare,docker,kubernetes,bash,git,github,gitlab,postman,figma,ps,ai,wordpress,arduino"
   alt="Technology Stack"
 />
 
