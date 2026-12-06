@@ -61,8 +61,6 @@ reliable, maintainable, and scalable software solutions.
 
 <h3>Database & Cache</h3>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,redis" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 
 <h3>Cloud & DevOps</h3>
 <img src="https://skillicons.dev/icons?i=azure,firebase,cloudflare,docker,kubernetes,bash" />
@@ -109,27 +107,11 @@ for Instagram Stories and social media.
 
 ---
 
-## 🎯 Areas of Interest
-
-- Full Stack Development
-- Backend Engineering
-- Software Architecture
-- System Design
-- Database Design
-- API Development & Integration
-- AI-Assisted Software Development
-- Workflow Automation
-
----
-
 ## 📫 Connect with Me
 
 <p>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:eliyassamudo@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
